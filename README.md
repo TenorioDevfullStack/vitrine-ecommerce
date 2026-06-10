@@ -5,6 +5,15 @@ e-commerce real: schema flexível por categoria, decisão consciente de *embeddi
 *referencing*, aggregation pipelines, índices justificados e **transação multi-documento**
 no checkout.
 
+![Catálogo da Vitrine](docs/catalogo.png)
+
+<details>
+<summary>Mais telas</summary>
+
+![Página de produto com atributos flexíveis por categoria](docs/produto.png)
+
+</details>
+
 ## Stack
 
 | Camada    | Tecnologias |
